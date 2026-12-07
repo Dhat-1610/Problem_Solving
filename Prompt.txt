@@ -1,0 +1,4 @@
+Student Attendance prediction
+Now I will give the use case for building the ML model end - end and code it in google collab and use gspreads to store live data and give me the url so that I can use the url in the power BI to build live interactive dashboards 
+My use case : Student Attendance prediction
+LLM Used : Claude
